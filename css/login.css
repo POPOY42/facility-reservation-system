@@ -1,0 +1,160 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins",sans-serif;
+}
+
+.border-box{
+justify-content: center;
+display: flex;
+align-items: center;
+min-height: 100vh;
+background-color: aliceblue;
+}
+.form-box{
+background-color: white;
+    width: 700px;
+    padding: 40px 40px 50px;
+    border-radius: 6px;
+    border: none;
+    box-shadow: 0 20px 30px rgb(194, 226, 255);
+
+}
+.form-box h1{
+    text-align: center
+}
+
+input{
+width: 100%;
+margin: 12px 0;
+padding: 12px;
+border: 2px solid #ddd;
+outline: none;
+border-radius: 6px;
+font-size: 16px;
+
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 6px;
+    background-color: #0095ff;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+button{
+    background-color: #0095ff;
+}
+.register-link a {
+    color: #0095ff;
+    text-decoration: none;
+    margin-top: 15px;
+}
+.register-link a:hover {
+    text-decoration: underline;
+}
+.register-link p{
+
+    text-align: center;
+    padding-top: 12px;
+}
+
+
+
+
+
+
+
+
+
+
+
+/* LOG OUTT*/
+
+.logout-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #eef7ff;
+    padding: 20px;
+}
+
+.logout-box {
+    width: 100%;
+    max-width: 420px;
+    background: #ffffff;
+    border: 1px solid #dbe7f2;
+    border-radius: 10px;
+    padding: 35px 30px;
+    text-align: center;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.06);
+}
+
+.logout-box h2 {
+    margin: 0 0 12px;
+    font-size: 26px;
+    color: #111111;
+}
+
+.logout-box p {
+    margin: 0 0 25px;
+    font-size: 14px;
+    color: #666666;
+    line-height: 1.5;
+}
+
+.logout-box form {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+.logout-box button {
+    border: none;
+    border-radius: 6px;
+    padding: 11px 20px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.logout-box button[name="cancel"] {
+    background: #eaf4ff;
+    color: #129af3;
+}
+
+.logout-box button[name="cancel"]:hover {
+    background: #dceeff;
+}
+
+.logout-box button[name="logout"] {
+    background: #129af3;
+    color: #ffffff;
+}
+
+.logout-box button[name="logout"]:hover {
+    background: #0d87d8;
+}
+
+@media (max-width: 500px) {
+    .logout-box {
+        padding: 30px 20px;
+    }
+
+    .logout-box form {
+        flex-direction: column;
+    }
+
+    .logout-box button {
+        width: 100%;
+    }
+}

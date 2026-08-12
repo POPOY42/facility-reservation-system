@@ -1,0 +1,235 @@
+.main-content {
+    flex: 1;
+    padding: 40px;
+    background-color: #eef7ff;
+}
+
+.create-header {
+    margin-bottom: 25px;
+}
+
+.create-header h1 {
+    margin: 0 0 8px;
+    font-size: 30px;
+    color: #111111;
+}
+
+.create-header p {
+    margin: 0;
+    font-size: 14px;
+    color: #666666;
+}
+
+.reservation-form {
+    width: 500px;
+    background-color: #ffffff;
+    padding: 30px;
+    border: 1px solid #dbe7f2;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.04);
+    margin-bottom: 35px;
+}
+
+.forms {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 18px;
+}
+
+.forms label {
+    margin-bottom: 7px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #111111;
+}
+
+.forms input,
+.forms select {
+    width: 100%;
+    padding: 12px;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    background-color: #f8fbff;
+    border: 1px solid #dbe7f2;
+    border-radius: 6px;
+    outline: none;
+}
+
+.forms input:focus,
+.forms select:focus {
+    border-color: #129af3;
+}
+
+.form-buttons {
+    margin-top: 10px;
+}
+
+.reserve-btn {
+    width: 100%;
+    padding: 13px;
+    background-color: #129af3;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.reserve-btn:hover {
+    background-color: #0d87d8;
+}
+
+.error-message {
+    margin: 6px 0 0;
+    font-size: 13px;
+    color: #d93025;
+}
+
+.schedule-error {
+    margin-bottom: 15px;
+}
+
+.reservations-list {
+    margin-top: 20px;
+}
+
+.reservations-list h2 {
+    margin: 0 0 6px;
+    font-size: 22px;
+    color: #111111;
+}
+
+.reservations-list > p {
+    margin: 0 0 20px;
+    font-size: 14px;
+    color: #666666;
+}
+
+.reservation-boxes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.reservation-box {
+    width: 260px;
+    padding: 20px;
+    background-color: #ffffff;
+    border: 1px solid #dbe7f2;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.04);
+}
+
+.reservation-box h3 {
+    margin: 0 0 15px;
+    font-size: 18px;
+    color: #129af3;
+}
+
+.reservation-box p {
+    margin: 8px 0;
+    font-size: 14px;
+    color: #555555;
+}
+
+.reservation-box strong {
+    color: #111111;
+}
+
+.reservation-status {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 6px 12px;
+    background-color: #eaf4ff;
+    color: #129af3;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.empty-reservations {
+    width: 500px;
+    padding: 25px;
+    background-color: #ffffff;
+    border: 1px solid #dbe7f2;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.empty-reservations p {
+    margin: 0;
+    font-size: 14px;
+    color: #666666;
+}
+.cancel-form {
+    margin-top: 15px;
+}
+
+.cancel-btn {
+    width: 100%;
+    padding: 10px;
+    background-color: #ffffff;
+    color: #d93025;
+    border: 1px solid #d93025;
+    border-radius: 6px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.cancel-btn:hover {
+    background-color: #d93025;
+    color: #ffffff;
+}
+
+
+
+
+
+.reservation-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.edit-btn,
+.delete-btn {
+    flex: 1;
+    padding: 9px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.edit-btn {
+    background-color: #eaf4ff;
+    color: #129af3;
+    border: 1px solid #129af3;
+}
+
+.edit-btn:hover {
+    background-color: #129af3;
+    color: #ffffff;
+}
+
+.delete-btn {
+    background-color: #ffffff;
+    color: #d93025;
+    border: 1px solid #d93025;
+}
+
+.delete-btn:hover {
+    background-color: #d93025;
+    color: #ffffff;
+}
+
+.reservation-actions form {
+    flex: 1;
+}
+
+.reservation-actions button {
+    width: 100%;
+}
